@@ -5,7 +5,7 @@
 # ✨ 𝓐𝓾𝓷𝓰 𝓚𝓸 𝓚𝓸 𝓞𝓸 ✨
 ### 🧙‍♂️ *𝓡𝓮𝓼𝓮𝓪𝓻𝓬𝓱𝓮𝓻 & 𝓔𝓷𝓰𝓲𝓷𝓮𝓮𝓻 𝓲𝓷 𝓗𝓟𝓒, 𝓐𝓘/𝓜𝓛 & 𝓛𝓸𝔀-𝓡𝓮𝓼𝓸𝓾𝓻𝓬𝓮 𝓝𝓛𝓟* 🚀
 
-![Typing Animation](https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=2800&pause=900&color=F5C542&center=true&vCenter=true&width=720&lines=HPC+%26+Data+Science+%7C+AI%2FML+%7C+Burmese+NLP;Founder+%40+Burmese+AI+Research+Institute;MITx+SDS+%7C+UoE+M.Sc.+HPC+with+Data+Science+('27))
+![Typing Animation](https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=2800&pause=900&color=F5C542&center=true&vCenter=true&width=720&lines=HPC+%26+Data+Science+%7C+AI%2FML+%7C+Burmese+NLP;Founder+%40+Burmese+AI+Research+Institute;MITx+SDS+%7C+TheUniversityofEdinburgh+M.Sc.+HPC+with+Data+Science+('27))
 
 🗾 `Kobe, Hyogo, Japan` · 🎓 `B.Sc. CS (3.8/4.0)` · 🏛️ `MITx SDS` · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 `The University of Edinburgh M.Sc. HPC with Data Science ('27)`
 
