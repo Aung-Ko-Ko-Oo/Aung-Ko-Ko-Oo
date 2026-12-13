@@ -29,7 +29,7 @@ Based in **Kobe, Hyogo, Japan** 🗾, my work spans **High Performance Computing
 - 🔬🧪 ***Founder & Lead Researcher — Burmese Artificial Intelligence Research Institute*** *(Mar 2026 – Present)*: Building open-source data parsing utilities, transformer fine-tuning benchmarks, localized text classification, and sequence-to-sequence workflows for low-resource character architectures.
 - 🧠⚡ ***Lead Developer — Intelligent Tutoring System (ITS) NLP Engine*** *(Apr 2026 – Present)*: Developing Python/PyTorch deep learning text pipelines and Scikit-learn classifiers paired with Deep Knowledge Tracing (DKT) for real-time student proficiency tracking.
 - 🕵️‍♂️📊 ***Independent Creator — Low-Resource Language Vision & Sequence Benchmarks***: Crafting NumPy-optimized computer vision and sequence-to-sequence pipelines for irregular character layouts, linguistic segmentation, dataset ingestion, and evaluation.
-- 🏆🎉 ***Community & Builder***: Member of **Team AIE** and the **YOUTH** organization, active **hackathon participant**, and builder who enjoys turning coursework into working software while strengthening UI/UX and ML/AI skills.
+
 
 ---
 
